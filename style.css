@@ -1,0 +1,32 @@
+#container{
+    height: 200px;
+    display: flex;
+    align-items: flex-end;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: white; /* Default light background */
+    color: black;            /* Default light text */
+}
+
+.bar{
+    width: 10px;
+    background-color: black;
+    margin: 1px;
+}
+
+#baramount{
+    width: 15px; 
+}
+
+body.theme-dark {
+    background-color: #121212; /* Dark background */
+    color: rgb(4, 255, 0);              /* White text */
+}
+
+body.theme-dark .bar {
+    background-color: rgb(25, 116, 2);
+}
